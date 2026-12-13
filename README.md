@@ -1,3 +1,5 @@
+> **This project has been superseded by [rustcalc3](https://github.com/George-lewis/rustcalc3).** It is no longer maintained.
+
 # RustCalc
 
 A CLI calculator written in rust
